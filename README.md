@@ -1,9 +1,9 @@
-# errysn/tap
+# bilicubestudio/tap
 
-Homebrew tap for [BilicFont Editor](https://github.com/errysn/bilicfont-editor), a desktop font editor on a headless FontForge engine.
+Homebrew tap for [BilicFont Editor](https://github.com/bilicubestudio/bilicfont-editor), a desktop font editor on a headless FontForge engine.
 
 ```sh
-brew install --cask errysn/tap/bilicfont-editor
+brew install --cask bilicubestudio/tap/bilicfont-editor
 ```
 
 The cask in `Casks/` is updated automatically when a new version is released.
